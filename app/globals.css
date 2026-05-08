@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --kb-cream: #fbf7f8;
+  --kb-ink: #1f1b1c;
+  --kb-muted: #6b6063;
+  --kb-pink: #d8899b;
+  --kb-pink-600: #cc7187;
+  --kb-gold: #f2c94c;
+
+  --background: var(--kb-cream);
+  --foreground: var(--kb-ink);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-kb-cream: var(--kb-cream);
+  --color-kb-ink: var(--kb-ink);
+  --color-kb-muted: var(--kb-muted);
+  --color-kb-pink: var(--kb-pink);
+  --color-kb-pink-600: var(--kb-pink-600);
+  --color-kb-gold: var(--kb-gold);
+
+  --font-sans: var(--font-poppins);
+  --font-serif: var(--font-playfair);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+
+@media (min-width: 1024px) {
+  .kba-hero-photo {
+    -webkit-mask-image: linear-gradient(
+      to left,
+      rgba(0, 0, 0, 1) 0%,
+      rgba(0, 0, 0, 1) 72%,
+      rgba(0, 0, 0, 0) 100%
+    );
+    mask-image: linear-gradient(
+      to left,
+      rgba(0, 0, 0, 1) 0%,
+      rgba(0, 0, 0, 1) 72%,
+      rgba(0, 0, 0, 0) 100%
+    );
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+  }
+}
